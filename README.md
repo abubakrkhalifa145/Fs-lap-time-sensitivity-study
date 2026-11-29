@@ -44,10 +44,6 @@ A lap-time sensitivity study of a Formula Student 2027 combustion car (Honda CBR
 | Final drive | 6.333 |
 | Drivetrain efficiency | 80 % |
 
-<p>
-  <img src="figures/engine-torque-power.png" alt="Engine torque and power against engine speed for B0" width="49%">
-  <img src="figures/traction-model.png" alt="Traction model for B0" width="49%">
-</p>
 
 ## Repository contents
 
